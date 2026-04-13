@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-vip-gold: #D4AF37;
+  --color-vip-gold-light: #F0D870;
+  --color-vip-dark: #0D0D1A;
+  --color-vip-darker: #070710;
+  --color-vip-purple: #6B21A8;
+  --color-vip-purple-light: #9333EA;
+  --color-vip-card: #1A1A2E;
+  --color-vip-card-hover: #222240;
+  --color-vip-border: #2A2A4A;
+  --color-vip-text: #E0E0F0;
+  --color-vip-text-muted: #9090B0;
+  --color-vip-green: #10B981;
+  --color-vip-red: #EF4444;
+  --color-vip-blue: #3B82F6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-vip-darker);
+  color: var(--color-vip-text);
+}
+
+::selection {
+  background-color: var(--color-vip-gold);
+  color: var(--color-vip-dark);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-vip-darker);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-vip-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-vip-gold);
+}
